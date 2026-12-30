@@ -15,7 +15,7 @@ export interface TimespanDefinition extends Omit<ObjectDefinition, 'type' | 'fie
 
 declare module '@sanity/types' {
   export interface IntrinsicDefinitions {
-    timespan: TimespanDefinition
+    Timespan: TimespanDefinition
   }
 }
 
@@ -123,7 +123,7 @@ export const timespan = defineType({
     select: {
       timespanTitle: 'edtf',
     },
-    prepare({ timespanTitle }: { timespanTitle: string }) {
+    prepare({ timespanTitle }) {
       return {
         title: timespanTitle,
       }

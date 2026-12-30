@@ -15,7 +15,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:seidhr/muna.git"
+    "url": "git@github.com:seidhr/muna.git",
+    "directory": "packages/sanity-plugin-timespan-input"
   },
   "license": "MIT",
   "author": "Tarje Lavik <tarje.lavik@gmail.com>",
@@ -23,15 +24,11 @@
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.esm.js",
-      "require": "./dist/index.cjs",
-      "default": "./dist/index.esm.js"
+      "default": "./dist/index.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "./dist/index.cjs",
-  "types": "./dist/index.d.cts",
-  "module": "./dist/index.esm.js",
+  "types": "./dist/index.d.ts",
   "files": [
     "dist",
     "sanity.json",
@@ -57,8 +54,8 @@
     "edtf": "^4.9.0"
   },
   "devDependencies": {
-    "@sanity/pkg-utils": "^6.12.2",
-    "@sanity/plugin-kit": "^4.0.19",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/styled-components": "^5.1.28",
     "@types/react": "^19.2.7",
     "@typescript-eslint/eslint-plugin": "^8.0.0",
@@ -72,26 +69,36 @@
     "npm-run-all": "^4.1.5",
     "prettier": "^3.0.3",
     "prettier-plugin-packagejson": "^2.4.5",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-is": "^19.2.3",
     "rimraf": "^5.0.1",
-    "sanity": "^5.1.0",
-    "styled-components": "^6.1.13",
-    "typescript": "5.4"
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^18 || ^19.2.3",
-    "sanity": "^3 || ^4 || ^5"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
+    "styled-components": "^6.1.15"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {
-      "eslintImports": false
+      "eslintImports": false,
+      "bannedFiles": false,
+      "oxfmt": false,
+      "oxlint": false
     }
   },
   "browserslist": "extends @sanity/browserslist-config",
-  "sideEffects": false
+  "sideEffects": false,
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./package.json": "./package.json"
+    }
+  }
 }
