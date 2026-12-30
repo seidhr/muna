@@ -1,6 +1,7 @@
 # sanity-plugin-timespan-input
 
-> This is a **Sanity Studio v3** plugin.
+> This is a **Sanity Studio v6 and v7** plugin.
+> For Studio v3 to v5, please install the 4.x version: `npm install @seidhr/sanity-plugin-timespan-input@4`
 > For the v2 version, please install the v2.0.2 version.
 > `npm install @seidhr/sanity-plugin-timespan-input@v2.0.2`
 

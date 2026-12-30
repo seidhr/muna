@@ -4,7 +4,7 @@ import { parse } from 'edtf'
 import { ReactNode } from 'react'
 
 import { EDTFDate, EDTFInterval, TimespanValue } from '../types'
-import { Period } from './Period'
+import { Period } from './period'
 
 interface PreviewProps {
   value: TimespanValue

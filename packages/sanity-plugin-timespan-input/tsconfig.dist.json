@@ -13,7 +13,7 @@
     "rootDir": ".",
     "outDir": "./dist",
     "emitDeclarationOnly": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "module": "preserve",
     "noEmit": true,
   }
